@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Cybersecurity Skills Hub</title>
+
+  <!-- A style block to keep the pages tidy.
+       The same block is used on every page so they all look the same. -->
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      color: #222;
+      background-color: #f4f7f9;
+    }
+    header {
+      background-color: #0b3d5c;
+      color: #ffffff;
+      padding: 15px 25px;
+    }
+    nav {
+      background-color: #114d73;
+      padding: 10px 25px;
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-right: 18px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    nav a.current {
+      color: #ffd166;
+    }
+    main {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 25px;
+      background-color: #ffffff;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+    h1, h2, h3 { color: #0b3d5c; }
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #555;
+      font-size: 14px;
+    }
+    table {
+      border-collapse: collapse;   /* makes the table borders "collapse" into one line */
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid #114d73;
+      padding: 8px 10px;
+      text-align: left;
+    }
+    th { background-color: #e3eef5; }
+    blockquote {
+      border-left: 4px solid #1f8fb8;
+      margin: 15px 0;
+      padding: 8px 15px;
+      background-color: #eef6fb;
+      font-style: italic;
+    }
+    label { display: inline-block; margin-top: 10px; font-weight: bold; }
+    input, select, textarea { padding: 6px; margin-top: 4px; }
+    button {
+      margin-top: 15px;
+      background-color: #1f8fb8;
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Cybersecurity Skills Hub</h1>
+    <p>A beginner-friendly place to learn how to stay safe online.</p>
+  </header>
+
+  <!-- This navigation bar is the SAME on every page, so you can move
+       between all pages easily. -->
+  <nav>
+    <a href="index.html" class="current">Home</a>
+    <a href="learn.html">Learn the Basics</a>
+    <a href="threats.html">Common Threats</a>
+    <a href="register.html">Sign Up</a>
+  </nav>
+
+  <main>
+    <!-- Inserting an image with the <img> tag -->
+    <img src="data:image/jpeg;base64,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" alt="Cybersecurity Skills Hub banner with a padlock shield">
+
+    <h2>Welcome!</h2>
+    <p>
+      The internet is a wonderful place, but it can also be risky.
+      <strong>Cybersecurity</strong> simply means protecting your devices,
+      accounts, and personal information from people who want to misuse them.
+      This site teaches the <em>basics</em> in plain language &mdash; no
+      technical background needed.
+    </p>
+
+    <h3>What you will learn here</h3>
+    <!-- Unordered list -->
+    <ul>
+      <li>How to create strong passwords</li>
+      <li>How to spot scams and fake messages</li>
+      <li>The most common online threats and how they work</li>
+      <li>Simple habits that keep you safe every day</li>
+    </ul>
+
+    <hr>
+
+    <h3>How to use this site</h3>
+    <p>
+      Start with <a href="learn.html">Learn the Basics</a> to build good habits,
+      then visit <a href="threats.html">Common Threats</a> to see what to watch
+      out for. When you are ready, <a href="register.html">sign up</a> for our
+      free beginner newsletter.
+    </p>
+
+    <blockquote>
+      "Security is not a product, but a process." &mdash; a popular saying in
+      the cybersecurity world.
+    </blockquote>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Cybersecurity Skills Hub &middot; A learning project.</p>
+  </footer>
+
+</body>
+</html>
