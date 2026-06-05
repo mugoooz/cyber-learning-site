@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | Cybersecurity Skills Hub</title>
+
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; margin: 0; color: #222; background-color: #f4f7f9; }
+    header { background-color: #0b3d5c; color: #ffffff; padding: 15px 25px; }
+    nav { background-color: #114d73; padding: 10px 25px; }
+    nav a { color: #ffffff; text-decoration: none; margin-right: 18px; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    nav a.current { color: #ffd166; }
+    main { max-width: 850px; margin: 0 auto; padding: 25px; background-color: #ffffff; }
+    h1, h2, h3 { color: #0b3d5c; }
+    footer { text-align: center; padding: 15px; color: #555; font-size: 14px; }
+    fieldset { border: 1px solid #114d73; border-radius: 6px; margin-bottom: 18px; padding: 12px 18px; }
+    legend { font-weight: bold; color: #0b3d5c; padding: 0 6px; }
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input[type="text"], input[type="email"], input[type="password"], input[type="tel"], select, textarea {
+      width: 100%; max-width: 360px; padding: 7px; margin-top: 4px; box-sizing: border-box;
+    }
+    .inline { display: inline; font-weight: normal; margin-top: 6px; }
+    button { margin-top: 18px; background-color: #1f8fb8; color: #ffffff; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-size: 15px; }
+    button:hover { background-color: #156d8e; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Cybersecurity Skills Hub</h1>
+    <p>Join our free beginner newsletter.</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="learn.html">Learn the Basics</a>
+    <a href="threats.html">Common Threats</a>
+    <a href="register.html" class="current">Sign Up</a>
+  </nav>
+
+  <main>
+    <h2>Create Your Free Account</h2>
+    <p>Fill in the form below to get weekly safety tips sent to your inbox. Fields marked with * are required.</p>
+
+    <!-- A form with many different input types -->
+    <form action="#" method="post">
+
+      <fieldset>
+        <legend>Your Details</legend>
+
+        <!-- 1. text input -->
+        <label for="fullname">Full name *</label>
+        <input type="text" id="fullname" name="fullname" placeholder="e.g. Jane Doe" required>
+
+        <!-- 2. email input -->
+        <label for="email">Email address *</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <!-- 3. password input -->
+        <label for="password">Choose a password *</label>
+        <input type="password" id="password" name="password" minlength="8" required>
+
+        <!-- 4. tel input -->
+        <label for="phone">Phone number (optional)</label>
+        <input type="tel" id="phone" name="phone" placeholder="+254 700 000000">
+      </fieldset>
+
+      <fieldset>
+        <legend>Your Experience Level</legend>
+        <!-- radio buttons: choose one -->
+        <label class="inline"><input type="radio" name="level" value="beginner" checked> Beginner</label><br>
+        <label class="inline"><input type="radio" name="level" value="intermediate"> Some experience</label><br>
+        <label class="inline"><input type="radio" name="level" value="advanced"> Confident user</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Topics You Care About</legend>
+        <!-- checkboxes: choose any -->
+        <label class="inline"><input type="checkbox" name="topics" value="passwords"> Passwords</label><br>
+        <label class="inline"><input type="checkbox" name="topics" value="scams"> Spotting scams</label><br>
+        <label class="inline"><input type="checkbox" name="topics" value="privacy"> Online privacy</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>A Few More Things</legend>
+
+        <!-- dropdown menu -->
+        <label for="hear">How did you hear about us?</label>
+        <select id="hear" name="hear">
+          <option value="">-- Please choose --</option>
+          <option value="friend">From a friend</option>
+          <option value="search">Search engine</option>
+          <option value="school">School or college</option>
+          <option value="social">Social media</option>
+        </select>
+
+        <!-- textarea -->
+        <label for="goal">What do you hope to learn?</label>
+        <textarea id="goal" name="goal" rows="4" placeholder="Tell us in a sentence or two..."></textarea>
+      </fieldset>
+
+      <!-- submit button -->
+      <button type="submit">Sign Me Up</button>
+    </form>
+
+    <hr>
+
+    <p>
+      Already know the basics? Head back to the
+      <a href="index.html">Home</a> page or review the
+      <a href="threats.html">Common Threats</a>.
+    </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Cybersecurity Skills Hub &middot; A learning project.</p>
+  </footer>
+
+</body>
+</html>
